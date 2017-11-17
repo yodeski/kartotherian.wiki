@@ -1,17 +1,21 @@
 Welcome to the kartotherian wiki!
 ## Installing postgres - postgis
 
-`sudo apt-get install postgresql postgresql-contrib postgis postgresql-9.3-postgis-2.1`
+`sudo apt-get install postgresql postgresql-contrib postgis`
 
 `sudo -u postgres -i`
+
 `createuser username # answer yes for superuser (although this isn't strictly necessary)`
+
 `createdb -E UTF8 -O username gis`
-`exit`
+
 
 ### Create a Unix user for this user, too, choosing a password when prompted:
 
-`sudo useradd -m username`
-`sudo passwd username`
+`sudo useradd -m username` 
+
+`sudo passwd username` 
+
 
 ### Set up PostGIS on the PostgreSQL database (again, substitute your username for username below):
 

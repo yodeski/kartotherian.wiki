@@ -18,7 +18,12 @@ Welcome to the kartotherian wiki!
 `sudo -u postgres psql`
 `\c gis`
 `CREATE EXTENSION postgis;`
+`CREATE EXTENSION hstore;`
 `ALTER TABLE geometry_columns OWNER TO username;`
 `ALTER TABLE spatial_ref_sys OWNER TO username;`
 `\q`
 `exit`
+
+`osm2pgsql -d appgis -E 4326 --hstore ~/path/to/data.osm.pbf`
+
+(if low memory, try running with --slim. To see if osm2psq crash because of memor, run: `dmesg`)
